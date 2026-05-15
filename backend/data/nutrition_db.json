@@ -1,0 +1,20 @@
+{
+  "ingredients": [
+    { "name": "Maize", "dm": 0.88, "me": 13.5, "cp": 0.09, "price": 22, "icon": "corn", "category": "Concentrate" },
+    { "name": "Wheat Bran", "dm": 0.89, "me": 11.0, "cp": 0.15, "price": 18, "icon": "barley", "category": "Concentrate" },
+    { "name": "Soybean Meal", "dm": 0.90, "me": 12.5, "cp": 0.44, "price": 45, "icon": "shimmer", "category": "Concentrate" },
+    { "name": "Cottonseed Cake", "dm": 0.91, "me": 10.5, "cp": 0.22, "price": 28, "icon": "shimmer", "category": "Concentrate" },
+    { "name": "Green Fodder (Maize)", "dm": 0.25, "me": 9.0, "cp": 0.08, "price": 3, "icon": "leaf", "category": "Fodder" },
+    { "name": "Napier Grass", "dm": 0.22, "me": 8.0, "cp": 0.07, "price": 2, "icon": "leaf", "category": "Fodder" },
+    { "name": "Rice Straw", "dm": 0.90, "me": 6.5, "cp": 0.03, "price": 5, "icon": "wheat", "category": "Fodder" },
+    { "name": "Lucerne", "dm": 0.25, "me": 9.5, "cp": 0.18, "price": 8, "icon": "leaf", "category": "Fodder" },
+    { "name": "Mineral Mixture", "dm": 0.95, "me": 0, "cp": 0, "price": 80, "icon": "spoon-sugar", "category": "Supplement" }
+  ],
+  "requirements": {
+    "Holstein Friesian": { "m_me": 65, "m_cp": 450, "p_me_per_l": 5.2, "p_cp_per_l": 90, "dmi_bw_pct": 0.035 },
+    "Jersey": { "m_me": 55, "m_cp": 400, "p_me_per_l": 6.1, "p_cp_per_l": 105, "dmi_bw_pct": 0.038 },
+    "Gir": { "m_me": 45, "m_cp": 350, "p_me_per_l": 5.5, "p_cp_per_l": 85, "dmi_bw_pct": 0.028 },
+    "Sahiwal": { "m_me": 48, "m_cp": 380, "p_me_per_l": 5.7, "p_cp_per_l": 88, "dmi_bw_pct": 0.030 },
+    "Default": { "m_me": 50, "m_cp": 400, "p_me_per_l": 5.5, "p_cp_per_l": 90, "dmi_bw_pct": 0.032 }
+  }
+}

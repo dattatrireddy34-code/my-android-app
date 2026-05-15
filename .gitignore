@@ -1,0 +1,13 @@
+# Android
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+
+# Node.js
+backend/node_modules/
+backend/.env
+
+# OS
+.DS_Store
